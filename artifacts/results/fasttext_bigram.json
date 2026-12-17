@@ -1,0 +1,20 @@
+{
+  "model_key": "fasttext_bigram",
+  "family": "fastText",
+  "variant": "wordNgrams=2",
+  "hyperparams": {
+    "wordNgrams": 2,
+    "lr": 0.1,
+    "dim": 10,
+    "epoch": 5,
+    "bucket": 2000000
+  },
+  "val_accuracy": 0.25050167224080266,
+  "val_macro_f1": 0.10016047071409467,
+  "test_accuracy": 0.25,
+  "test_macro_f1": 0.1,
+  "train_time_s": 3.251887599937618,
+  "infer_ms_per_1k": 39.96492106173383,
+  "infer_device": "CPU",
+  "model_size_mb": 83.586033
+}

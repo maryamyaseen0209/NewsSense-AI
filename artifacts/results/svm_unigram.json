@@ -1,0 +1,24 @@
+{
+  "model_key": "svm_unigram",
+  "family": "TF-IDF + SVM",
+  "variant": "ngram=(1, 1)",
+  "hyperparams": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "C": 0.25,
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "val_accuracy": 0.9214882943143813,
+  "val_macro_f1": 0.9212530585099779,
+  "test_accuracy": 0.9203947368421053,
+  "test_macro_f1": 0.9202144547093545,
+  "train_time_s": 10.427552299806848,
+  "infer_ms_per_1k": 44.24394736385071,
+  "infer_device": "CPU",
+  "model_size_mb": 2.132865,
+  "n_features": 40169
+}

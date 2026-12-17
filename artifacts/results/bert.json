@@ -1,0 +1,25 @@
+{
+  "model_key": "bert",
+  "family": "BERT",
+  "variant": "bert-base-uncased",
+  "hyperparams": {
+    "model": "bert-base-uncased",
+    "max_len": 128,
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "warmup": 0.06,
+    "weight_decay": 0.01,
+    "fp16": true
+  },
+  "val_accuracy": 0.9494983277591973,
+  "val_macro_f1": 0.9494734457327834,
+  "test_accuracy": 0.9447368421052632,
+  "test_macro_f1": 0.9447674442956183,
+  "train_time_s": 1157.381916253,
+  "infer_ms_per_1k": 1874.567041842104,
+  "infer_device": "Tesla T4",
+  "model_size_mb": 438.677626,
+  "n_parameters": 109485316,
+  "infer_ms_per_1k_cpu": 188867.89894921743
+}

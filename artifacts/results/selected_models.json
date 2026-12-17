@@ -1,0 +1,5 @@
+{
+ "TF-IDF + SVM": "svm_bigram",
+ "fastText": "fasttext_unigram",
+ "BERT": "bert"
+}

@@ -1,0 +1,5 @@
+{
+ "TF-IDF + SVM": 0.96,
+ "fastText": 0.99,
+ "BERT": 0.88
+}

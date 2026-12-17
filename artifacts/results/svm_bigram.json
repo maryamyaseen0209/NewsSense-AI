@@ -1,0 +1,24 @@
+{
+  "model_key": "svm_bigram",
+  "family": "TF-IDF + SVM",
+  "variant": "ngram=(1, 2)",
+  "hyperparams": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "C": 0.5,
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "val_accuracy": 0.9262541806020067,
+  "val_macro_f1": 0.9260168323745137,
+  "test_accuracy": 0.924078947368421,
+  "test_macro_f1": 0.9238843161026671,
+  "train_time_s": 17.623590299859643,
+  "infer_ms_per_1k": 77.3754210431913,
+  "infer_device": "CPU",
+  "model_size_mb": 24.623313,
+  "n_features": 416202
+}

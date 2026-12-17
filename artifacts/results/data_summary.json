@@ -1,0 +1,18 @@
+{
+ "raw_train": 120000,
+ "raw_test": 7600,
+ "removed_conflicting": 105,
+ "removed_duplicates": 264,
+ "removed_test_overlap": 32,
+ "train": 107639,
+ "val": 11960,
+ "test": 7600,
+ "median_words": 37.0,
+ "class_counts_raw_train": {
+  "World": 30000,
+  "Sports": 30000,
+  "Business": 30000,
+  "Sci/Tech": 30000
+ },
+ "quick_run": false
+}

@@ -4,3 +4,4 @@ artifacts/*
 !artifacts/data/
 artifacts/data/*
 !artifacts/data/.gitkeep
+!artifacts/results/
